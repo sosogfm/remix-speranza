@@ -2,11 +2,13 @@
 
 import { writeFileSync } from "fs";
 import { resolve } from "path";
+import { loadEnv } from "vite";
 
 const BASE_URL = "https://speranzatelie.com.br";
 
-const SUPABASE_URL = "https://ilqhmdyjrstajgnfyjyg.supabase.co";
-const SUPABASE_KEY = "sb_publishable_dmOTRgWCui-vYwQQXIjb8A__Z9X_gpr";
+const env = loadEnv("production", process.cwd(), "VITE_");
+const SUPABASE_URL = (env.VITE_SUPABASE_URL || "https://veezsgxcuhpppxbzdecl.supabase.co").replace(/\/$/, "");
+const SUPABASE_KEY = env.VITE_SUPABASE_PUBLISHABLE_KEY || "sb_publishable_OYJQfl6zdsG_giToY-o8lQ_xEYSy7C1";
 
 interface SitemapEntry {
   path: string;
