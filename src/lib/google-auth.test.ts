@@ -30,7 +30,7 @@ describe("Google sign-in after export", () => {
 
   it("keeps managed Google sign-in for this Cloud backend", async () => {
     vi.stubEnv("VITE_SUPABASE_URL", "https://ilqhmdyjrstajgnfyjyg.supabase.co");
-    vi.mocked(lovable.auth.signInWithOAuth).mockResolvedValue({ redirected: true });
+    vi.mocked(lovable.auth.signInWithOAuth).mockResolvedValue({ error: null, redirected: true });
     await signInWithGoogle();
     expect(lovable.auth.signInWithOAuth).toHaveBeenCalledWith("google", {
       redirect_uri: window.location.origin,
