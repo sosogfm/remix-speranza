@@ -4,17 +4,17 @@
  * Para trocar qualquer foto, basta substituir o link abaixo
  * (ou importar um arquivo de `src/assets`).
  */
-import pratinhosMonograma from "@/assets/pratinhos-monograma.jpg.asset.json";
-import insta1 from "@/assets/insta-1.avif.asset.json";
-import insta2 from "@/assets/insta-2.avif.asset.json";
-import insta3 from "@/assets/insta-3.avif.asset.json";
-import insta4 from "@/assets/insta-4.avif.asset.json";
-import insta5 from "@/assets/insta-5.avif.asset.json";
-import insta6 from "@/assets/insta-6.avif.asset.json";
+import pratinhosMonograma from "@/assets/pratinhos-monograma.jpg";
+import insta1 from "@/assets/insta-1.avif";
+import insta2 from "@/assets/insta-2.avif";
+import insta3 from "@/assets/insta-3.avif";
+import insta4 from "@/assets/insta-4.avif";
+import insta5 from "@/assets/insta-5.avif";
+import insta6 from "@/assets/insta-6.avif";
 
 export const siteImages = {
   /** Foto grande do topo da página inicial */
-  homeHero: pratinhosMonograma.url,
+  homeHero: pratinhosMonograma,
 
 
   /** Página "Sobre" */
@@ -26,11 +26,11 @@ export const siteImages = {
 
   /** Grade do Instagram (usada enquanto não houver conexão com o Instagram) */
   instagramFallback: [
-    insta1.url,
-    insta2.url,
-    insta3.url,
-    insta4.url,
-    insta5.url,
-    insta6.url,
+    insta1,
+    insta2,
+    insta3,
+    insta4,
+    insta5,
+    insta6,
   ],
 } as const;

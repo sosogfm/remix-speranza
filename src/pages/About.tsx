@@ -5,8 +5,8 @@ import { Layout } from "@/components/Layout";
 import { Seo } from "@/components/Seo";
 import { Button } from "@/components/ui/button";
 import { site } from "@/data/site";
-import xicaraPresente from "@/assets/xicara-presente.jpg.asset.json";
-import bandejaLibelula from "@/assets/bandeja-libelula.jpg.asset.json";
+import xicaraPresente from "@/assets/xicara-presente.jpg";
+import bandejaLibelula from "@/assets/bandeja-libelula.jpg";
 
 const About = () => {
   const heroRef = useRef<HTMLDivElement>(null);
@@ -168,7 +168,7 @@ const About = () => {
             >
               <div className="aspect-[4/5] overflow-hidden group">
                 <img
-                  src={xicaraPresente.url}
+                  src={xicaraPresente}
                   alt="Xícara e pires pintados à mão com caixa de presente"
                   className="w-full h-full object-cover transition-transform duration-[1.5s] ease-out group-hover:scale-105"
                 />
@@ -311,7 +311,7 @@ const About = () => {
       <section className="py-16 md:py-40 relative overflow-hidden">
         <div className="absolute inset-0">
           <img
-            src={bandejaLibelula.url}
+            src={bandejaLibelula}
             alt="Bandeja, porta-joias e caneca de porcelana pintados à mão com rosas e libélulas em ouro"
             className="w-full h-full object-cover"
           />
